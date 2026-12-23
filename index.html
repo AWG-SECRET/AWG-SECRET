@@ -22,19 +22,21 @@
 
     .node {
       position: absolute;
+      left: 100vw;
+      white-space: nowrap;
       border: 1px solid #d0d0d0;
       padding: 6px 10px;
       font-size: 11px;
       color: #777777;
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.9);
       user-select: none;
       pointer-events: none;
-      animation: float 10s infinite ease-in-out alternate;
+      animation: marquee linear infinite;
     }
 
-    @keyframes float {
-      0% { transform: translate(0px, 0px); }
-      100% { transform: translate(12px, -15px); }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(-100vw - 120%)); }
     }
 
     .terminal-box {
@@ -118,16 +120,16 @@
 </head>
 <body>
 
-  <div class="node" style="top: 8%; left: 10%; animation-delay: 0s;">[NODE_01] // WAITING</div>
-  <div class="node" style="top: 15%; right: 12%; animation-delay: 1.5s;">[NODE_02] // NO SIGNAL</div>
-  <div class="node" style="top: 28%; left: 22%; animation-delay: 3s;">[NODE_03] // ENCRYPTED</div>
-  <div class="node" style="bottom: 22%; left: 14%; animation-delay: 2s;">[NODE_04] // WHERE DID YOU LOOK?</div>
-  <div class="node" style="bottom: 12%; right: 18%; animation-delay: 4s;">[NODE_05] // 10 SYMBOLS</div>
-  <div class="node" style="top: 65%; right: 10%; animation-delay: 1s;">[NODE_06] // NOTHING IS RANDOM</div>
-  <div class="node" style="top: 10%; left: 48%; animation-delay: 2.5s;">[NODE_07] // OBSERVING</div>
-  <div class="node" style="bottom: 8%; left: 42%; animation-delay: 3.5s;">[NODE_08] // TRACE: NULL</div>
-  <div class="node" style="top: 45%; left: 6%; animation-delay: 0.5s;">[NODE_09] // LISTEN CLOSELY</div>
-  <div class="node" style="top: 48%; right: 7%; animation-delay: 2.8s;">[NODE_10] // ACCESS RESTRICTED</div>
+  <div class="node" style="top: 6%; animation-duration: 22s; animation-delay: -2s;">[NODE_01] // WAITING</div>
+  <div class="node" style="top: 14%; animation-duration: 28s; animation-delay: -14s;">[NODE_02] // NO SIGNAL</div>
+  <div class="node" style="top: 22%; animation-duration: 20s; animation-delay: -7s;">[NODE_03] // ENCRYPTED</div>
+  <div class="node" style="top: 30%; animation-duration: 32s; animation-delay: -21s;">[NODE_04] // WHERE DID YOU LOOK?</div>
+  <div class="node" style="top: 38%; animation-duration: 25s; animation-delay: -5s;">[NODE_05] // 10 SYMBOLS</div>
+  <div class="node" style="top: 62%; animation-duration: 26s; animation-delay: -11s;">[NODE_06] // NOTHING IS RANDOM</div>
+  <div class="node" style="top: 70%; animation-duration: 21s; animation-delay: -18s;">[NODE_07] // OBSERVING</div>
+  <div class="node" style="top: 78%; animation-duration: 30s; animation-delay: -4s;">[NODE_08] // TRACE: NULL</div>
+  <div class="node" style="top: 86%; animation-duration: 24s; animation-delay: -15s;">[NODE_09] // LISTEN CLOSELY</div>
+  <div class="node" style="top: 93%; animation-duration: 29s; animation-delay: -9s;">[NODE_10] // ACCESS RESTRICTED</div>
 
   <div class="terminal-box" id="box">
     <div style="margin-bottom: 14px; font-size: 13px; letter-spacing: 2px;">ENTER ACCESS CODE</div>
